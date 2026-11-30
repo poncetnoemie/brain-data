@@ -1565,7 +1565,11 @@
     "releaseDate": "2025-06-27",
     "cover": "https://i.scdn.co/image/ab67616d00001e02512843375a828fa200157793",
     "comment": null,
-    "bestTrack": null,
+    "bestTrack": {
+      "id": "36G8waMPdIIngjy9mYs7ai",
+      "name": "Same But Different Now",
+      "trackNumber": 2
+    },
     "tags": [
       "top 2025"
     ],
