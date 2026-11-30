@@ -4402,5 +4402,16 @@
     "media": [
       "vinyle"
     ]
+  },
+  {
+    "albumId": "2ITnf8HOokOJxjv483Dszk",
+    "albumName": "Who Loves The Sun",
+    "artistName": "Chat Pile",
+    "releaseDate": "2026-09-04",
+    "addedAt": "2026-11-30T15:24:38.051Z",
+    "cover": "https://i.scdn.co/image/ab67616d00001e02ab1229a45362b56b4d06a405",
+    "media": [
+      "cd"
+    ]
   }
 ]
