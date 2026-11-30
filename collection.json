@@ -4372,13 +4372,24 @@
   },
   {
     "albumId": "2ITnf8HOokOJxjv483Dszk",
-    "albumName": null,
-    "artistName": null,
-    "releaseDate": null,
+    "albumName": "Who Loves The Sun",
+    "artistName": "Chat Pile",
+    "releaseDate": "2026-09-04",
     "addedAt": "2026-11-30T15:45:18.739Z",
-    "cover": null,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02ab1229a45362b56b4d06a405",
     "media": [
       "cd"
+    ]
+  },
+  {
+    "albumId": "12RVUYoOj8TCAfgP7L3zOg",
+    "albumName": "The Bestiary",
+    "artistName": "Castle Rat",
+    "releaseDate": "2025-09-19",
+    "addedAt": "2026-11-30T15:45:32.250Z",
+    "cover": "https://i.scdn.co/image/ab67616d00001e029d34d17cb51ded120e29881a",
+    "media": [
+      "vinyle"
     ]
   }
 ]
