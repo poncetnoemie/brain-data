@@ -1082,11 +1082,7 @@
     "addedAt": "2025-12-30T00:54:12.210Z",
     "cover": "https://i.scdn.co/image/ab67616d00001e0232e41eeda5dc0c6b8f5e8fe4",
     "comment": null,
-    "bestTrack": {
-      "id": "47YEvXHvRjQqKcx7l79xvr",
-      "name": "I Think I'm Paranoid - 2018 Remaster",
-      "trackNumber": 2
-    },
+    "bestTrack": null,
     "tags": []
   },
   {
@@ -1528,7 +1524,7 @@
     "artistName": "Mandy, Indiana",
     "releaseDate": "2026-02-06",
     "cover": "https://i.scdn.co/image/ab67616d00001e02515f91e90266ff3cdc78e7c8",
-    "comment": "Coucou, c'est la violence ! Mais pas comme on s'y attend.",
+    "comment": "Coucou, c'est la violence. Mais pas comme on s'y attend :)",
     "bestTrack": {
       "id": "19z11iXrItwqbl0otWcLCT",
       "name": "Magazine",
@@ -1593,6 +1589,11 @@
     "comment": null,
     "bestTrack": null,
     "tags": [],
-    "addedAt": "2026-12-01T00:55:34.874Z"
+    "addedAt": "2026-12-01T00:55:34.874Z",
+    "links": {
+      "bandcamp": "https://lalabandlala.bandcamp.com/album/heaven-2",
+      "deezer": "https://www.deezer.com/fr/album/863338322",
+      "appleMusic": "https://music.apple.com/fr/album/heaven-2/1855684694"
+    }
   }
 ]
