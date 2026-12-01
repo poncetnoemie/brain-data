@@ -1579,5 +1579,16 @@
       "deezer": "https://www.deezer.com/en/album/730024491",
       "appleMusic": "https://music.apple.com/fr/album/die-in-love/1804151130"
     }
+  },
+  {
+    "albumId": "5DNFT7cSHevC4ayOuLA22e",
+    "albumName": "Heaven 2",
+    "artistName": "Lala Lala",
+    "releaseDate": "2026-02-27",
+    "cover": "https://i.scdn.co/image/ab67616d00001e02b6ca0842ec56dbbfac425be4",
+    "comment": null,
+    "bestTrack": null,
+    "tags": [],
+    "addedAt": "2026-12-01T00:55:34.874Z"
   }
 ]
