@@ -1082,7 +1082,11 @@
     "addedAt": "2025-12-30T00:54:12.210Z",
     "cover": "https://i.scdn.co/image/ab67616d00001e0232e41eeda5dc0c6b8f5e8fe4",
     "comment": null,
-    "bestTrack": null,
+    "bestTrack": {
+      "id": "47YEvXHvRjQqKcx7l79xvr",
+      "name": "I Think I'm Paranoid - 2018 Remaster",
+      "trackNumber": 2
+    },
     "tags": []
   },
   {
@@ -1565,30 +1569,10 @@
     "releaseDate": "2025-06-27",
     "cover": "https://i.scdn.co/image/ab67616d00001e02512843375a828fa200157793",
     "comment": null,
-    "bestTrack": {
-      "id": "36G8waMPdIIngjy9mYs7ai",
-      "name": "Same But Different Now",
-      "trackNumber": 2
-    },
+    "bestTrack": null,
     "tags": [
       "top 2025"
     ],
-    "addedAt": "2026-11-30T15:23:16.707Z",
-    "links": {
-      "bandcamp": "https://greetdeath.bandcamp.com/album/die-in-love",
-      "deezer": "https://www.deezer.com/en/album/730024491",
-      "appleMusic": "https://music.apple.com/fr/album/die-in-love/1804151130"
-    }
-  },
-  {
-    "albumId": "5DNFT7cSHevC4ayOuLA22e",
-    "albumName": "Heaven 2",
-    "artistName": "Lala Lala",
-    "releaseDate": "2026-02-27",
-    "cover": "https://i.scdn.co/image/ab67616d00001e02b6ca0842ec56dbbfac425be4",
-    "comment": null,
-    "bestTrack": null,
-    "tags": [],
-    "addedAt": "2026-12-01T00:55:34.874Z"
+    "addedAt": "2026-11-30T15:23:16.707Z"
   }
 ]
