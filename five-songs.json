@@ -90,7 +90,9 @@
     "deezerId": "16023777403",
     "appleMusicId": null,
     "icon": "bird",
-    "tags": [],
+    "tags": [
+      "chanter"
+    ],
     "name": "⚓️ Aller à la mer",
     "description": "",
     "spotifyUrl": "https://open.spotify.com/playlist/2wdMUWYNAO5HPod4XVUkKU",
