@@ -176,7 +176,10 @@
     "deezerId": "16023811343",
     "appleMusicId": null,
     "icon": "ghost",
-    "tags": [],
+    "tags": [
+      "la nuitée",
+      "un peu de douceur"
+    ],
     "name": "👻 Parler aux fantômes",
     "description": "",
     "spotifyUrl": "https://open.spotify.com/playlist/3DC0mrnmjyEVZiSdIqNMK2",
