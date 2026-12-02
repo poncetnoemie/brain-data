@@ -430,7 +430,10 @@
     "deezerId": "16023829523",
     "appleMusicId": null,
     "icon": "car",
-    "tags": [],
+    "tags": [
+      "sortir",
+      "un peu de douceur"
+    ],
     "name": "🚘 Prendre la route",
     "description": "",
     "spotifyUrl": "https://open.spotify.com/playlist/5csXNKatthmvqygd3IxNta",
