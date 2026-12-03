@@ -403,7 +403,7 @@
     "description": "",
     "spotifyUrl": "https://open.spotify.com/playlist/5csXNKatthmvqygd3IxNta",
     "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:5csXNKatthmvqygd3IxNta",
-    "cover": null,
+    "cover": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-covers/11-22864f9f10.jpg",
     "duration": 1239020,
     "tracks": [
       {
