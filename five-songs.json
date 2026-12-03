@@ -19,7 +19,7 @@
     "description": "",
     "spotifyUrl": "https://open.spotify.com/playlist/2wdMUWYNAO5HPod4XVUkKU",
     "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:2wdMUWYNAO5HPod4XVUkKU",
-    "cover": null,
+    "cover": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-covers/6-f7f056dee9.jpg",
     "duration": 1085448,
     "tracks": [
       {
@@ -239,7 +239,7 @@
     "comment": null,
     "publishedAt": null,
     "draft": false,
-    "name": "Penser à la mort",
+    "name": "💀 Penser à la mort",
     "description": "",
     "spotifyUrl": "https://open.spotify.com/playlist/79mMx4RkpSHoHlAtuJ3ugx",
     "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:79mMx4RkpSHoHlAtuJ3ugx",
