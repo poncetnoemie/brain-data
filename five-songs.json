@@ -1,5 +1,95 @@
 [
   {
+    "id": "6",
+    "spotifyId": "2wdMUWYNAO5HPod4XVUkKU",
+    "deezerId": "16023777403",
+    "appleMusicId": null,
+    "icon": "bird",
+    "tags": [
+      "avoir du peps",
+      "chanter",
+      "la journée",
+      "sortir"
+    ],
+    "order": 2,
+    "comment": "Savez-vous que les saumons peuvent avoir des poux ?",
+    "publishedAt": null,
+    "draft": false,
+    "name": "Aller à la mer",
+    "description": "",
+    "spotifyUrl": "https://open.spotify.com/playlist/2wdMUWYNAO5HPod4XVUkKU",
+    "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:2wdMUWYNAO5HPod4XVUkKU",
+    "cover": null,
+    "duration": 1085448,
+    "tracks": [
+      {
+        "id": "6NL6s0I7uOoBbUPKxdydA6",
+        "name": "Piscine",
+        "artists": [
+          "Camille"
+        ],
+        "album": "OUÏ",
+        "releaseDate": "2017-06-02",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273375abcb2ab18edc277523652",
+        "durationMs": 148413,
+        "spotifyUrl": "https://open.spotify.com/track/6NL6s0I7uOoBbUPKxdydA6",
+        "addedAt": "2024-03-15T00:14:23Z"
+      },
+      {
+        "id": "1hNDArsNrUSfzWjnAbBkqt",
+        "name": "The Sea The Sea",
+        "artists": [
+          "Peggy Sue"
+        ],
+        "album": "The First Aid EP",
+        "releaseDate": "2008-12-08",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2731d72140a50632467d05a35f0",
+        "durationMs": 222809,
+        "spotifyUrl": "https://open.spotify.com/track/1hNDArsNrUSfzWjnAbBkqt",
+        "addedAt": "2024-03-11T17:54:44Z"
+      },
+      {
+        "id": "3rIXqC0xq7tBukmBpt6p5G",
+        "name": "It's Getting Boring By The Sea",
+        "artists": [
+          "Blood Red Shoes"
+        ],
+        "album": "Box Of Secrets",
+        "releaseDate": "2008-01-01",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273ea344de6f13b14481e59f9c7",
+        "durationMs": 176160,
+        "spotifyUrl": "https://open.spotify.com/track/3rIXqC0xq7tBukmBpt6p5G",
+        "addedAt": "2024-04-14T15:02:42Z"
+      },
+      {
+        "id": "4iYxMdFNh66ErmYaLRrr4n",
+        "name": "The Sea",
+        "artists": [
+          "Exitmusic"
+        ],
+        "album": "From Silence",
+        "releaseDate": "2011-10-04",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273e9da6c5cb0d90a944032401a",
+        "durationMs": 269320,
+        "spotifyUrl": "https://open.spotify.com/track/4iYxMdFNh66ErmYaLRrr4n",
+        "addedAt": "2024-04-14T15:02:22Z"
+      },
+      {
+        "id": "6ZLGthToczpvnL5Eoy6yrY",
+        "name": "Pure Shores",
+        "artists": [
+          "All Saints"
+        ],
+        "album": "Saints & Sinners",
+        "releaseDate": "2000-08-16",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273c919cc963e27a28375201a5a",
+        "durationMs": 268746,
+        "spotifyUrl": "https://open.spotify.com/track/6ZLGthToczpvnL5Eoy6yrY",
+        "addedAt": "2024-04-14T15:06:15Z"
+      }
+    ]
+  },
+  {
     "id": "5",
     "spotifyId": "6szvHobh1yW9VzptDOlrmX",
     "deezerId": "16018054803",
@@ -85,6 +175,128 @@
         "durationMs": 361040,
         "spotifyUrl": "https://open.spotify.com/track/00r2NL4OsWabgi5tQdxJ7K",
         "addedAt": "2024-04-09T08:20:44Z"
+      }
+    ]
+  },
+  {
+    "id": "122",
+    "spotifyId": "4XULDDSoDIezTmUOFkbn1v",
+    "deezerId": null,
+    "appleMusicId": null,
+    "icon": "hands-pray",
+    "tags": [
+      "un peu de douceur"
+    ],
+    "order": null,
+    "comment": null,
+    "publishedAt": null,
+    "draft": false,
+    "name": "Trouver la foi",
+    "description": "",
+    "spotifyUrl": "https://open.spotify.com/playlist/4XULDDSoDIezTmUOFkbn1v",
+    "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:4XULDDSoDIezTmUOFkbn1v",
+    "cover": null,
+    "duration": 526874,
+    "tracks": [
+      {
+        "id": "3BjkI7c3qvymbD5ZpBqs5i",
+        "name": "Confide In Me",
+        "artists": [
+          "Christopher Stracey",
+          "Marika Hackman",
+          "Budapest Art Choir"
+        ],
+        "album": "The Body (Soundtrack from the Netflix Series)",
+        "releaseDate": "2026-11-11",
+        "cover": "https://i.scdn.co/image/ab67616d0000b27392fd83a570e797187bed740e",
+        "durationMs": 126874,
+        "spotifyUrl": "https://open.spotify.com/track/3BjkI7c3qvymbD5ZpBqs5i",
+        "addedAt": "2026-12-01T21:28:25Z"
+      },
+      {
+        "id": "6JnZ9hXxtXTtjwB3aAptTf",
+        "name": "Punish",
+        "artists": [
+          "Ethel Cain"
+        ],
+        "album": "Perverts",
+        "releaseDate": "2025-01-08",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273c6d1d934d100fa2167c71b5d",
+        "durationMs": 400000,
+        "spotifyUrl": "https://open.spotify.com/track/6JnZ9hXxtXTtjwB3aAptTf",
+        "addedAt": "2026-12-01T21:30:25Z"
+      }
+    ]
+  },
+  {
+    "id": "65",
+    "spotifyId": "79mMx4RkpSHoHlAtuJ3ugx",
+    "deezerId": null,
+    "appleMusicId": null,
+    "icon": null,
+    "tags": [],
+    "order": null,
+    "comment": null,
+    "publishedAt": null,
+    "draft": false,
+    "name": "Penser à la mort",
+    "description": "",
+    "spotifyUrl": "https://open.spotify.com/playlist/79mMx4RkpSHoHlAtuJ3ugx",
+    "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:79mMx4RkpSHoHlAtuJ3ugx",
+    "cover": null,
+    "duration": 1271259,
+    "tracks": [
+      {
+        "id": "4T1iiabe7G0UjWQJCY6NE2",
+        "name": "Videotape",
+        "artists": [
+          "Radiohead"
+        ],
+        "album": "In Rainbows",
+        "releaseDate": "2007-12-28",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273de3c04b5fc750b68899b20a9",
+        "durationMs": 279634,
+        "spotifyUrl": "https://open.spotify.com/track/4T1iiabe7G0UjWQJCY6NE2",
+        "addedAt": "2024-03-17T16:54:35Z"
+      },
+      {
+        "id": "21gCYJP9C9GUNI4jCZhheZ",
+        "name": "Go Dig My Grave",
+        "artists": [
+          "Lankum"
+        ],
+        "album": "False Lankum",
+        "releaseDate": "2023-03-24",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273c5ea103218fe2f50b610f5cc",
+        "durationMs": 518745,
+        "spotifyUrl": "https://open.spotify.com/track/21gCYJP9C9GUNI4jCZhheZ",
+        "addedAt": "2024-08-06T20:29:38Z"
+      },
+      {
+        "id": "3hz7gbHVcObYH4BG2KR2sy",
+        "name": "Don't Do It",
+        "artists": [
+          "Sharon Van Etten"
+        ],
+        "album": "Epic",
+        "releaseDate": "2010-09-21",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2738c73ffae872bd99100e51cdb",
+        "durationMs": 305600,
+        "spotifyUrl": "https://open.spotify.com/track/3hz7gbHVcObYH4BG2KR2sy",
+        "addedAt": "2024-08-06T20:30:15Z"
+      },
+      {
+        "id": "5dSPiSs9A6jOHluVuL5i9r",
+        "name": "tombeau",
+        "artists": [
+          "Pomme"
+        ],
+        "album": "tombeau",
+        "releaseDate": "2022-06-07",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2733a7ef46aa71b411334997ee8",
+        "durationMs": 167280,
+        "spotifyUrl": "https://open.spotify.com/track/5dSPiSs9A6jOHluVuL5i9r",
+        "addedAt": "2024-08-06T20:31:10Z"
       }
     ]
   }
