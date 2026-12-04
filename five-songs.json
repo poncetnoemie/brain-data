@@ -13,6 +13,7 @@
     ],
     "order": 2,
     "comment": "Savez-vous que les saumons peuvent avoir des poux ?",
+    "illustration": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-illustrations/6-4ff940aab7.jpg",
     "publishedAt": "2026-12-03",
     "draft": false,
     "name": "Aller à la mer",
@@ -87,8 +88,7 @@
         "spotifyUrl": "https://open.spotify.com/track/6ZLGthToczpvnL5Eoy6yrY",
         "addedAt": "2024-04-14T15:06:15Z"
       }
-    ],
-    "illustration": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-illustrations/6-4ff940aab7.jpg"
+    ]
   },
   {
     "id": "5",
@@ -103,6 +103,7 @@
     ],
     "order": 1,
     "comment": "Saviez-vous qu'en **Alsace** il y a beaucoup d'églises et que leurs cloches sonnent fièrement chaque quart d'heure même durant la nuit ?",
+    "illustration": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-illustrations/5-5ee0c88585.jpg",
     "publishedAt": "2026-11-28",
     "draft": false,
     "name": "Trouver Morphée",
@@ -177,8 +178,7 @@
         "spotifyUrl": "https://open.spotify.com/track/00r2NL4OsWabgi5tQdxJ7K",
         "addedAt": "2024-04-09T08:20:44Z"
       }
-    ],
-    "illustration": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-illustrations/5-5ee0c88585.jpg"
+    ]
   },
   {
     "id": "122",
@@ -191,6 +191,7 @@
     ],
     "order": null,
     "comment": null,
+    "illustration": null,
     "publishedAt": null,
     "draft": false,
     "name": "Trouver la foi",
