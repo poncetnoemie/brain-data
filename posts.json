@@ -1,0 +1,61 @@
+[
+  {
+    "id": "rebecca-black-hot-wet-delirious",
+    "title": "Rebecca Black - Hot Wet Delirious",
+    "date": "2026-11-04",
+    "type": "video",
+    "size": 2,
+    "category": "musique",
+    "tags": [],
+    "image": null,
+    "url": "https://youtu.be/MX6ZbnN0z6E?si=I6cOZI4I_vM2kriU",
+    "description": null,
+    "body": "<p>Mais fallait prévenir que <strong>Rebecca Black</strong> était cool en 2026 !</p>"
+  },
+  {
+    "id": "music-timeliner",
+    "title": "Music Timeliner",
+    "date": "2026-11-01",
+    "type": "post",
+    "size": 2,
+    "category": "musique",
+    "tags": [
+      "jeu"
+    ],
+    "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/posts-images/music-timeliner.jpg",
+    "url": null,
+    "description": null,
+    "body": "<p>Comme moi, vous aimez la musique et les choses rangées dans le bon ordre ?</p>\n<p>Une salve de 8 morceaux à classer par ordre chronologique est dispo chaque jour sur <a href=\"https://www.musictimeliner.com\" target=\"_blank\" >musictimeliner.com</a></p>"
+  },
+  {
+    "id": "kexp-malcriada-under",
+    "title": "Malcriada - Under (Live on KEXP)",
+    "date": "2026-09-21",
+    "type": "video",
+    "size": 2,
+    "category": "musique",
+    "tags": [
+      "electro",
+      "live",
+      "crystal castle",
+      "kexp"
+    ],
+    "image": null,
+    "url": "https://youtu.be/Dxm06FUGLhA?si=v9gQ3KkO8BkQonjk",
+    "description": null,
+    "body": "<p>Crystal Castle en remplaçant le cringe par de l&#39;auto-dérision ? C&#39;est oui en espagnol.</p>"
+  },
+  {
+    "id": "salut",
+    "title": "Salut",
+    "date": "2026-08-16",
+    "type": "post",
+    "size": 3,
+    "category": "diableries",
+    "tags": [],
+    "image": null,
+    "url": null,
+    "description": null,
+    "body": "<p>C&#39;est le retour du blog comme au bon vieux temps.</p>"
+  }
+]
