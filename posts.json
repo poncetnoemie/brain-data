@@ -7,7 +7,13 @@
     "size": 2,
     "category": "musique",
     "tags": [],
-    "image": null,
+    "artists": [
+      {
+        "id": "3Vl9fyKMIdLMswk8ai3mm9",
+        "name": "Rebecca Black"
+      }
+    ],
+    "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/posts-images/rebecca-black-hot-wet-delirious-adc1d5b012.jpg",
     "url": "https://youtu.be/MX6ZbnN0z6E?si=I6cOZI4I_vM2kriU",
     "description": null,
     "body": "<p>Mais fallait prévenir que <strong>Rebecca Black</strong> était cool en 2026 !</p>"
@@ -22,10 +28,11 @@
     "tags": [
       "jeu"
     ],
+    "artists": [],
     "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/posts-images/music-timeliner-c401825317.jpg",
     "url": null,
     "description": null,
-    "body": "<p>Comme moi, vous aimez la musique et les choses rangées dans le bon ordre ?</p>\n<p>Une salve de 8 morceaux à classer par ordre chronologique est dispo chaque jour sur <a href=\"https://www.musictimeliner.com\" target=\"_blank\" >musictimeliner.com</a></p>"
+    "body": "<p>Vous aimez la musique et les choses rangées dans le bon ordre ?</p>\n<p>Une salve de 8 morceaux à classer par ordre chronologique est dispo chaque jour sur <a href=\"https://www.musictimeliner.com\" target=\"_blank\" >musictimeliner.com</a></p>"
   },
   {
     "id": "kexp-malcriada-under",
@@ -37,13 +44,18 @@
     "tags": [
       "electro",
       "live",
-      "crystal castle",
       "kexp"
     ],
-    "image": null,
+    "artists": [
+      {
+        "id": "2ZUqAIo5iiRcSaq7TQBW5C",
+        "name": "Malcriada"
+      }
+    ],
+    "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/posts-images/kexp-malcriada-under-83da0c2380.jpg",
     "url": "https://youtu.be/Dxm06FUGLhA?si=v9gQ3KkO8BkQonjk",
     "description": null,
-    "body": "<p>Crystal Castle en remplaçant le cringe par de l&#39;auto-dérision ? C&#39;est oui en espagnol.</p>"
+    "body": "<p>Du Crystal Castle en remplaçant le cringe par de l&#39;auto-dérision ? C&#39;est oui en espagnol.</p>"
   },
   {
     "id": "salut",
@@ -53,6 +65,7 @@
     "size": 3,
     "category": "diableries",
     "tags": [],
+    "artists": [],
     "image": null,
     "url": null,
     "description": null,
