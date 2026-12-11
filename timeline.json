@@ -10,7 +10,7 @@
         "spotifyUrl": "https://open.spotify.com/playlist/7qm35QaKdP2fjsbcoMNxxI",
         "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:7qm35QaKdP2fjsbcoMNxxI",
         "cover": "https://mosaic.scdn.co/640/ab67616d00001e025700869a50543306d71e9f29ab67616d00001e025d5a435bdd13e6f510e1e5bbab67616d00001e02acd7bfd3528656f76bf511b8ab67616d00001e02f3cb003a8fde8361bbbb43c2",
-        "duration": 21719949
+        "duration": 23221396
       },
       "chill": {
         "id": "118",
@@ -29,7 +29,7 @@
         "description": "",
         "spotifyUrl": "https://open.spotify.com/playlist/1eAp8jHaUALVdPeMZdhWsf",
         "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:1eAp8jHaUALVdPeMZdhWsf",
-        "cover": "https://mosaic.scdn.co/640/ab67616d00001e020ae2379eca411cdf731cb5beab67616d00001e02439a73a175c41e787912199bab67616d00001e024f00037c93d6fcd95d1fb3c1ab67616d00001e02e2675b44a672f35c44e045f8",
+        "cover": "https://mosaic.scdn.co/640/ab67616d00001e02439a73a175c41e787912199bab67616d00001e024dc8635183ee4689d3b431d4ab67616d00001e02b7c2f8e093bbcc9bf2750698ab67616d00001e02e2675b44a672f35c44e045f8",
         "duration": 1093166
       },
       "punchy": {
@@ -82,6 +82,32 @@
         "durationMs": 243648,
         "spotifyUrl": "https://open.spotify.com/track/42ft9mAcIe4HYTKnNahsY9",
         "addedAt": "2026-10-28T16:38:48Z"
+      },
+      {
+        "id": "2WBRJLWKMX7AOYw5Xhi5kj",
+        "name": "Blu tac piano",
+        "artists": [
+          "Cusk"
+        ],
+        "album": "Cusk",
+        "releaseDate": "2026-08-14",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2736bc9283bebfd408ca3e171ee",
+        "durationMs": 297546,
+        "spotifyUrl": "https://open.spotify.com/track/2WBRJLWKMX7AOYw5Xhi5kj",
+        "addedAt": "2026-08-20T23:50:04Z"
+      },
+      {
+        "id": "0rLtUuQgwIlw6vv2eqHKdt",
+        "name": "BEAT UP CHANEL$",
+        "artists": [
+          "Slayyyter"
+        ],
+        "album": "WOR$T GIRL IN AMERICA",
+        "releaseDate": "2026-03-27",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2734c6a0c9499470002aa8ba96f",
+        "durationMs": 198937,
+        "spotifyUrl": "https://open.spotify.com/track/0rLtUuQgwIlw6vv2eqHKdt",
+        "addedAt": "2026-12-11T17:10:46Z"
       }
     ]
   },
@@ -105,7 +131,7 @@
         "description": "",
         "spotifyUrl": "https://open.spotify.com/playlist/6HyQxi6EbxvZvCI6dEmbh1",
         "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:6HyQxi6EbxvZvCI6dEmbh1",
-        "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847ac3accf2c26f5f64e237f74",
+        "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847ac3accf2c26f5f64e237f74",
         "duration": 3610318
       },
       "dark": {
