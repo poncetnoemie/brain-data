@@ -155,7 +155,73 @@
         "duration": 2730587
       }
     },
-    "bestTracks": []
+    "bestTracks": [
+      {
+        "id": "0yJ64Iy2hcr9FAuWb6VvRa",
+        "name": "Sungazer",
+        "artists": [
+          "Shedfromthebody"
+        ],
+        "album": "Whisper and Wane",
+        "releaseDate": "2025-01-17",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273f741beab2d04ddcc9a85dbaf",
+        "durationMs": 250064,
+        "spotifyUrl": "https://open.spotify.com/track/0yJ64Iy2hcr9FAuWb6VvRa",
+        "addedAt": "2025-01-22T10:20:48Z"
+      },
+      {
+        "id": "7CItpriURLHpPMxlHIEn86",
+        "name": "Bodhidharma",
+        "artists": [
+          "Agriculture"
+        ],
+        "album": "Bodhidharma",
+        "releaseDate": "2025-07-09",
+        "cover": "https://i.scdn.co/image/ab67616d0000b27320f571741e87d1c42842f4b0",
+        "durationMs": 383200,
+        "spotifyUrl": "https://open.spotify.com/track/7CItpriURLHpPMxlHIEn86",
+        "addedAt": "2025-07-15T09:20:45Z"
+      },
+      {
+        "id": "6IP39XftgWyvzy1pRX1YiQ",
+        "name": "Punishers",
+        "artists": [
+          "Die Spitz"
+        ],
+        "album": "Something To Consume",
+        "releaseDate": "2025-09-12",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273eb669b77bb18a94ab93134c9",
+        "durationMs": 190325,
+        "spotifyUrl": "https://open.spotify.com/track/6IP39XftgWyvzy1pRX1YiQ",
+        "addedAt": "2026-04-13T16:23:41Z"
+      },
+      {
+        "id": "4yrGFOEOShLcK5uQAoLxCF",
+        "name": "Forgiving",
+        "artists": [
+          "Sir Chloe"
+        ],
+        "album": "Swallow the Knife",
+        "releaseDate": "2025-08-22",
+        "cover": "https://i.scdn.co/image/ab67616d0000b27350dc12edcb25e2cf6064f523",
+        "durationMs": 160687,
+        "spotifyUrl": "https://open.spotify.com/track/4yrGFOEOShLcK5uQAoLxCF",
+        "addedAt": "2025-08-30T22:07:20Z"
+      },
+      {
+        "id": "2eYz2ZEoHun4Lepj7nBM3S",
+        "name": "Fallen Cloud",
+        "artists": [
+          "Austra"
+        ],
+        "album": "Fallen Cloud",
+        "releaseDate": "2025-11-12",
+        "cover": "https://i.scdn.co/image/ab67616d0000b27315fd148caecbbe6612f3494e",
+        "durationMs": 276662,
+        "spotifyUrl": "https://open.spotify.com/track/2eYz2ZEoHun4Lepj7nBM3S",
+        "addedAt": "2025-11-14T09:30:51Z"
+      }
+    ]
   },
   {
     "year": 2024,
