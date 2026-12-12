@@ -267,7 +267,73 @@
         "duration": 3067266
       }
     },
-    "bestTracks": []
+    "bestTracks": [
+      {
+        "id": "4iaSz388a4iRMNRJZSClVG",
+        "name": "Loud Bark",
+        "artists": [
+          "Mannequin Pussy"
+        ],
+        "album": "I Got Heaven",
+        "releaseDate": "2024-03-01",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2738cfc7993e8b2e72b53ac34e2",
+        "durationMs": 183573,
+        "spotifyUrl": "https://open.spotify.com/track/4iaSz388a4iRMNRJZSClVG",
+        "addedAt": "2024-03-01T12:00:29Z"
+      },
+      {
+        "id": "01TnMXIy7mJJQ7E8uy937N",
+        "name": "Von dutch",
+        "artists": [
+          "Charli xcx"
+        ],
+        "album": "Von dutch",
+        "releaseDate": "2024-02-29",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2739a1d66fa7b33447bc3ad8cd8",
+        "durationMs": 164284,
+        "spotifyUrl": "https://open.spotify.com/track/01TnMXIy7mJJQ7E8uy937N",
+        "addedAt": "2024-02-29T17:28:36Z"
+      },
+      {
+        "id": "3T5brKdLNUAWh4cAqbGcHZ",
+        "name": "Bury",
+        "artists": [
+          "King Woman"
+        ],
+        "album": "I Saw The TV Glow (Original Soundtrack)",
+        "releaseDate": "2024-05-10",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273636a3c1d528b8038eba6b289",
+        "durationMs": 293402,
+        "spotifyUrl": "https://open.spotify.com/track/3T5brKdLNUAWh4cAqbGcHZ",
+        "addedAt": "2024-05-10T19:54:18Z"
+      },
+      {
+        "id": "0WbMK4wrZ1wFSty9F7FCgu",
+        "name": "Good Luck, Babe!",
+        "artists": [
+          "Chappell Roan"
+        ],
+        "album": "Good Luck, Babe!",
+        "releaseDate": "2024-04-05",
+        "cover": "https://i.scdn.co/image/ab67616d0000b27391b4bc7c88d91a42e0f3a8b7",
+        "durationMs": 218423,
+        "spotifyUrl": "https://open.spotify.com/track/0WbMK4wrZ1wFSty9F7FCgu",
+        "addedAt": "2024-08-15T20:47:53Z"
+      },
+      {
+        "id": "1qpgbyeSW2BPPuc3dSZ0QQ",
+        "name": "crystallized",
+        "artists": [
+          "Poppy"
+        ],
+        "album": "Negative Spaces",
+        "releaseDate": "2024-11-15",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273861d5b1470e2d95fe9aeba7c",
+        "durationMs": 186942,
+        "spotifyUrl": "https://open.spotify.com/track/1qpgbyeSW2BPPuc3dSZ0QQ",
+        "addedAt": "2025-03-26T16:11:05Z"
+      }
+    ]
   },
   {
     "year": 2023,
@@ -313,7 +379,73 @@
         "duration": 3060465
       }
     },
-    "bestTracks": []
+    "bestTracks": [
+      {
+        "id": "1wTopxO5eQBpxrBXPSbsUn",
+        "name": "A&W",
+        "artists": [
+          "Lana Del Rey"
+        ],
+        "album": "A&W",
+        "releaseDate": "2023-02-14",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273612a8360d16a1bece398c594",
+        "durationMs": 433916,
+        "spotifyUrl": "https://open.spotify.com/track/1wTopxO5eQBpxrBXPSbsUn",
+        "addedAt": "2023-02-20T12:09:56Z"
+      },
+      {
+        "id": "3FBSKklj1VepLcRQwzK6BP",
+        "name": "Colour of Joy",
+        "artists": [
+          "DILLY DALLY"
+        ],
+        "album": "Colour of Joy",
+        "releaseDate": "2023-03-02",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273aa98eba125a6aa04c8abe84c",
+        "durationMs": 257284,
+        "spotifyUrl": "https://open.spotify.com/track/3FBSKklj1VepLcRQwzK6BP",
+        "addedAt": "2023-03-04T11:49:24Z"
+      },
+      {
+        "id": "42zGV6FMvfy5SZ46DxLRed",
+        "name": "Solar Solar System",
+        "artists": [
+          "Lady Lamb"
+        ],
+        "album": "Solar Solar System",
+        "releaseDate": "2023-06-14",
+        "cover": "https://i.scdn.co/image/ab67616d0000b27343158bc52985bd43cbedd1a3",
+        "durationMs": 289000,
+        "spotifyUrl": "https://open.spotify.com/track/42zGV6FMvfy5SZ46DxLRed",
+        "addedAt": "2023-06-14T11:54:35Z"
+      },
+      {
+        "id": "21gCYJP9C9GUNI4jCZhheZ",
+        "name": "Go Dig My Grave",
+        "artists": [
+          "Lankum"
+        ],
+        "album": "False Lankum",
+        "releaseDate": "2023-03-24",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273c5ea103218fe2f50b610f5cc",
+        "durationMs": 518745,
+        "spotifyUrl": "https://open.spotify.com/track/21gCYJP9C9GUNI4jCZhheZ",
+        "addedAt": "2023-08-04T14:44:23Z"
+      },
+      {
+        "id": "5oPtHcs59sSxiaSUcRXJ2t",
+        "name": "Amnésie",
+        "artists": [
+          "ELOI"
+        ],
+        "album": "Dernier Orage",
+        "releaseDate": "2023-10-27",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273d5c4b509c8c58baf9277029a",
+        "durationMs": 219614,
+        "spotifyUrl": "https://open.spotify.com/track/5oPtHcs59sSxiaSUcRXJ2t",
+        "addedAt": "2023-11-10T16:42:51Z"
+      }
+    ]
   },
   {
     "year": 2022,
@@ -359,7 +491,73 @@
         "duration": 3084209
       }
     },
-    "bestTracks": []
+    "bestTracks": [
+      {
+        "id": "0U9ltIN4q3aBKGZDZq5cAW",
+        "name": "Constant Repeat",
+        "artists": [
+          "Charli xcx"
+        ],
+        "album": "CRASH",
+        "releaseDate": "2022-03-18",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273eefcaa4f481bb1c3b3b53743",
+        "durationMs": 189373,
+        "spotifyUrl": "https://open.spotify.com/track/0U9ltIN4q3aBKGZDZq5cAW",
+        "addedAt": "2022-03-18T16:43:09Z"
+      },
+      {
+        "id": "3k4CoiIQXiNBrwrmbBMDxj",
+        "name": "ALL UP IN YOUR MIND",
+        "artists": [
+          "Beyoncé"
+        ],
+        "album": "RENAISSANCE",
+        "releaseDate": "2022-07-29",
+        "cover": "https://i.scdn.co/image/ab67616d0000b27369a3c061676c2020adfe8315",
+        "durationMs": 169819,
+        "spotifyUrl": "https://open.spotify.com/track/3k4CoiIQXiNBrwrmbBMDxj",
+        "addedAt": "2022-08-01T23:33:43Z"
+      },
+      {
+        "id": "7FMG6KTqNPzTnPTDiMfyJs",
+        "name": "midnight sun",
+        "artists": [
+          "Nilüfer Yanya"
+        ],
+        "album": "PAINLESS",
+        "releaseDate": "2022-03-04",
+        "cover": "https://i.scdn.co/image/ab67616d0000b27309deebfa040d94e1a20f241a",
+        "durationMs": 282373,
+        "spotifyUrl": "https://open.spotify.com/track/7FMG6KTqNPzTnPTDiMfyJs",
+        "addedAt": "2022-12-07T00:37:53Z"
+      },
+      {
+        "id": "2FYGZDfsAnNsrm1gVbyKnG",
+        "name": "SAOKO",
+        "artists": [
+          "ROSALÍA"
+        ],
+        "album": "MOTOMAMI",
+        "releaseDate": "2022-03-18",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+        "durationMs": 137533,
+        "spotifyUrl": "https://open.spotify.com/track/2FYGZDfsAnNsrm1gVbyKnG",
+        "addedAt": "2023-01-11T14:32:15Z"
+      },
+      {
+        "id": "1hH8iCAI7si2uM6JGn7Pdl",
+        "name": "I Am You",
+        "artists": [
+          "Just Mustard"
+        ],
+        "album": "Heart Under",
+        "releaseDate": "2022-05-27",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273da3b9b030dca266ff85f06bc",
+        "durationMs": 230133,
+        "spotifyUrl": "https://open.spotify.com/track/1hH8iCAI7si2uM6JGn7Pdl",
+        "addedAt": "2022-12-24T14:14:37Z"
+      }
+    ]
   },
   {
     "year": 2021,
@@ -405,7 +603,73 @@
         "duration": 3028256
       }
     },
-    "bestTracks": []
+    "bestTracks": [
+      {
+        "id": "7mEDVrAHDnQJStDo8jKJJm",
+        "name": "SHUM",
+        "artists": [
+          "Go_A"
+        ],
+        "album": "SHUM",
+        "releaseDate": "2021-03-10",
+        "cover": "https://i.scdn.co/image/ab67616d0000b27368f4797c1be17b662e2ee62e",
+        "durationMs": 172675,
+        "spotifyUrl": "https://open.spotify.com/track/7mEDVrAHDnQJStDo8jKJJm",
+        "addedAt": "2021-05-25T15:01:47Z"
+      },
+      {
+        "id": "1Ih6CjzqI055l87s7W3LIg",
+        "name": "Morning Star",
+        "artists": [
+          "King Woman"
+        ],
+        "album": "Morning Star",
+        "releaseDate": "2021-06-02",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2734f586adc05a72de893fc770d",
+        "durationMs": 233898,
+        "spotifyUrl": "https://open.spotify.com/track/1Ih6CjzqI055l87s7W3LIg",
+        "addedAt": "2021-06-02T16:55:41Z"
+      },
+      {
+        "id": "1H41sRV3HdMgvJgABjdV7N",
+        "name": "Crying",
+        "artists": [
+          "Pom Pom Squad"
+        ],
+        "album": "Crying",
+        "releaseDate": "2021-06-08",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273450931f080f71779983906be",
+        "durationMs": 189222,
+        "spotifyUrl": "https://open.spotify.com/track/1H41sRV3HdMgvJgABjdV7N",
+        "addedAt": "2021-06-08T14:39:02Z"
+      },
+      {
+        "id": "6ydPTlLqw0Y1hWmEqCiRQK",
+        "name": "Control",
+        "artists": [
+          "Mannequin Pussy"
+        ],
+        "album": "Perfect",
+        "releaseDate": "2021-05-21",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273178e8adde3c6a3bd449914c9",
+        "durationMs": 195129,
+        "spotifyUrl": "https://open.spotify.com/track/6ydPTlLqw0Y1hWmEqCiRQK",
+        "addedAt": "2021-06-28T21:01:05Z"
+      },
+      {
+        "id": "6PZpNMstpIiRenGK5UyG5D",
+        "name": "Good Ones",
+        "artists": [
+          "Charli xcx"
+        ],
+        "album": "Good Ones",
+        "releaseDate": "2021-09-02",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273acf56e8c5d81a8884cc7e34b",
+        "durationMs": 136614,
+        "spotifyUrl": "https://open.spotify.com/track/6PZpNMstpIiRenGK5UyG5D",
+        "addedAt": "2021-09-03T15:06:17Z"
+      }
+    ]
   },
   {
     "year": 2020,
@@ -451,6 +715,73 @@
         "duration": 3163637
       }
     },
-    "bestTracks": []
+    "bestTracks": [
+      {
+        "id": "3F2aFZiQ2YjIg3e50pqC6c",
+        "name": "Fill the Crown",
+        "artists": [
+          "Poppy"
+        ],
+        "album": "I Disagree",
+        "releaseDate": "2020-01-09",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273f324906141ac56bf47a5d0b3",
+        "durationMs": 212316,
+        "spotifyUrl": "https://open.spotify.com/track/3F2aFZiQ2YjIg3e50pqC6c",
+        "addedAt": "2020-01-28T13:53:46Z"
+      },
+      {
+        "id": "7tn9xt1KSqifpc9FhpnBnW",
+        "name": "The Valley",
+        "artists": [
+          "Emma Ruth Rundle",
+          "Thou"
+        ],
+        "album": "The Valley",
+        "releaseDate": "2020-09-23",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2730a4289141a51f468478ee62f",
+        "durationMs": 538213,
+        "spotifyUrl": "https://open.spotify.com/track/7tn9xt1KSqifpc9FhpnBnW",
+        "addedAt": "2020-10-25T11:55:52Z"
+      },
+      {
+        "id": "1D1ExmOnmZoLpx08jGgav1",
+        "name": "Last Forest",
+        "artists": [
+          "TORRES"
+        ],
+        "album": "Silver Tongue",
+        "releaseDate": "2020-01-31",
+        "cover": "https://i.scdn.co/image/ab67616d0000b27347e5acd59d080525528debdc",
+        "durationMs": 224020,
+        "spotifyUrl": "https://open.spotify.com/track/1D1ExmOnmZoLpx08jGgav1",
+        "addedAt": "2020-02-04T13:27:51Z"
+      },
+      {
+        "id": "2GoMSXWCcYjZaobh80yOYY",
+        "name": "Klámstrákur",
+        "artists": [
+          "Hatari"
+        ],
+        "album": "Neyslutrans",
+        "releaseDate": "2020-01-17",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2735773c4030ba9815b07f10adf",
+        "durationMs": 216461,
+        "spotifyUrl": "https://open.spotify.com/track/2GoMSXWCcYjZaobh80yOYY",
+        "addedAt": "2020-01-26T12:41:55Z"
+      },
+      {
+        "id": "0fJTfkGfoHwWfJiHFvGpeZ",
+        "name": "Broken Sleep",
+        "artists": [
+          "Agnes Obel"
+        ],
+        "album": "Broken Sleep",
+        "releaseDate": "2020-01-07",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273f2d3a4d3e14152749c2c8d92",
+        "durationMs": 295966,
+        "spotifyUrl": "https://open.spotify.com/track/0fJTfkGfoHwWfJiHFvGpeZ",
+        "addedAt": "2020-01-15T16:44:05Z"
+      }
+    ]
   }
 ]
