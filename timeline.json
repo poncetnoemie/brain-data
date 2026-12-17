@@ -97,19 +97,38 @@
         "addedAt": "2026-08-20T23:50:04Z"
       },
       {
-        "id": "0rLtUuQgwIlw6vv2eqHKdt",
-        "name": "BEAT UP CHANEL$",
+        "id": "5GgxJ8afPLKHg4MHIxP0av",
+        "name": "UNKNOWN LOVERZ",
         "artists": [
           "Slayyyter"
         ],
         "album": "WOR$T GIRL IN AMERICA",
         "releaseDate": "2026-03-27",
         "cover": "https://i.scdn.co/image/ab67616d0000b2734c6a0c9499470002aa8ba96f",
-        "durationMs": 198937,
-        "spotifyUrl": "https://open.spotify.com/track/0rLtUuQgwIlw6vv2eqHKdt",
-        "addedAt": "2026-12-11T17:10:46Z"
+        "durationMs": 199323,
+        "spotifyUrl": "https://open.spotify.com/track/5GgxJ8afPLKHg4MHIxP0av",
+        "addedAt": "2026-06-09T16:43:55Z"
       }
-    ]
+    ],
+    "listening": {
+      "total": 8677,
+      "uniqueArtists": 966,
+      "uniqueAlbums": 1784,
+      "monthlyCounts": [
+        1366,
+        980,
+        1224,
+        530,
+        1082,
+        756,
+        264,
+        244,
+        296,
+        319,
+        714,
+        902
+      ]
+    }
   },
   {
     "year": 2025,
@@ -221,7 +240,26 @@
         "spotifyUrl": "https://open.spotify.com/track/2eYz2ZEoHun4Lepj7nBM3S",
         "addedAt": "2025-11-14T09:30:51Z"
       }
-    ]
+    ],
+    "listening": {
+      "total": 11248,
+      "uniqueArtists": 1170,
+      "uniqueAlbums": 2417,
+      "monthlyCounts": [
+        1410,
+        1062,
+        1498,
+        1259,
+        1029,
+        965,
+        851,
+        782,
+        573,
+        634,
+        208,
+        977
+      ]
+    }
   },
   {
     "year": 2024,
@@ -333,7 +371,26 @@
         "spotifyUrl": "https://open.spotify.com/track/1qpgbyeSW2BPPuc3dSZ0QQ",
         "addedAt": "2025-03-26T16:11:05Z"
       }
-    ]
+    ],
+    "listening": {
+      "total": 13693,
+      "uniqueArtists": 1533,
+      "uniqueAlbums": 2879,
+      "monthlyCounts": [
+        1381,
+        1231,
+        1362,
+        1142,
+        1560,
+        678,
+        1296,
+        747,
+        725,
+        1160,
+        1291,
+        1120
+      ]
+    }
   },
   {
     "year": 2023,
@@ -445,7 +502,26 @@
         "spotifyUrl": "https://open.spotify.com/track/5oPtHcs59sSxiaSUcRXJ2t",
         "addedAt": "2023-11-10T16:42:51Z"
       }
-    ]
+    ],
+    "listening": {
+      "total": 21153,
+      "uniqueArtists": 2184,
+      "uniqueAlbums": 4227,
+      "monthlyCounts": [
+        2361,
+        1819,
+        1402,
+        1860,
+        2248,
+        2200,
+        2380,
+        1271,
+        1250,
+        1628,
+        1614,
+        1120
+      ]
+    }
   },
   {
     "year": 2022,
@@ -557,7 +633,26 @@
         "spotifyUrl": "https://open.spotify.com/track/1hH8iCAI7si2uM6JGn7Pdl",
         "addedAt": "2022-12-24T14:14:37Z"
       }
-    ]
+    ],
+    "listening": {
+      "total": 15776,
+      "uniqueArtists": 1763,
+      "uniqueAlbums": 3160,
+      "monthlyCounts": [
+        2012,
+        1502,
+        1351,
+        1663,
+        1383,
+        829,
+        1098,
+        1489,
+        747,
+        1342,
+        999,
+        1361
+      ]
+    }
   },
   {
     "year": 2021,
@@ -669,7 +764,26 @@
         "spotifyUrl": "https://open.spotify.com/track/6PZpNMstpIiRenGK5UyG5D",
         "addedAt": "2021-09-03T15:06:17Z"
       }
-    ]
+    ],
+    "listening": {
+      "total": 20569,
+      "uniqueArtists": 1754,
+      "uniqueAlbums": 3371,
+      "monthlyCounts": [
+        2023,
+        1297,
+        1546,
+        1349,
+        1433,
+        2140,
+        775,
+        1809,
+        1630,
+        1688,
+        2385,
+        2494
+      ]
+    }
   },
   {
     "year": 2020,
@@ -782,6 +896,25 @@
         "spotifyUrl": "https://open.spotify.com/track/0fJTfkGfoHwWfJiHFvGpeZ",
         "addedAt": "2020-01-15T16:44:05Z"
       }
-    ]
+    ],
+    "listening": {
+      "total": 18973,
+      "uniqueArtists": 1908,
+      "uniqueAlbums": 3514,
+      "monthlyCounts": [
+        1777,
+        1656,
+        1737,
+        967,
+        1421,
+        1386,
+        1110,
+        1133,
+        1699,
+        1876,
+        1832,
+        2379
+      ]
+    }
   }
 ]
