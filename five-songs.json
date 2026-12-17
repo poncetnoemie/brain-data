@@ -20,7 +20,7 @@
     "spotifyUrl": "https://open.spotify.com/playlist/1uHMP0Dfk7b5MJS8qzT37G",
     "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:1uHMP0Dfk7b5MJS8qzT37G",
     "cover": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-covers/8-87db2bb21c.jpg",
-    "duration": 1070689,
+    "duration": 1095535,
     "tracks": [
       {
         "id": "7MIiMO4bHRpworM5eWirnq",
@@ -49,17 +49,17 @@
         "addedAt": "2024-05-24T08:19:55Z"
       },
       {
-        "id": "2I3zKTvwq866ali8Mj1gUE",
-        "name": "Hungry",
+        "id": "0DGh2Tj0Ar6XhcxxUHk66T",
+        "name": "Cake",
         "artists": [
-          "White Lung"
+          "Sir Chloe"
         ],
-        "album": "Paradise",
-        "releaseDate": "2016-05-06",
-        "cover": "https://i.scdn.co/image/ab67616d0000b2738bc14fa8da4115cdbe641df7",
-        "durationMs": 175706,
-        "spotifyUrl": "https://open.spotify.com/track/2I3zKTvwq866ali8Mj1gUE",
-        "addedAt": "2024-07-15T20:27:44Z"
+        "album": "I Am The Dog",
+        "releaseDate": "2023-05-19",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2736bd3d0a3b4d53e8fd9e2fb83",
+        "durationMs": 200552,
+        "spotifyUrl": "https://open.spotify.com/track/0DGh2Tj0Ar6XhcxxUHk66T",
+        "addedAt": "2026-12-17T23:35:51Z"
       },
       {
         "id": "629DixmZGHc7ILtEntuiWE",
@@ -192,9 +192,9 @@
     ],
     "order": 2,
     "comment": "<p>Saviez-vous que les saumons peuvent avoir des poux qui les dévorent vivants ?</p>",
+    "illustration": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-illustrations/6-4ff940aab7.jpg",
     "publishedAt": "2026-12-03",
     "draft": false,
-    "illustration": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-illustrations/6-4ff940aab7.jpg",
     "name": "Aller à la mer",
     "description": "",
     "spotifyUrl": "https://open.spotify.com/playlist/2wdMUWYNAO5HPod4XVUkKU",
