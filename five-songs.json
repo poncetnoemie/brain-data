@@ -110,7 +110,7 @@
     "spotifyUrl": "https://open.spotify.com/playlist/2wdMUWYNAO5HPod4XVUkKU",
     "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:2wdMUWYNAO5HPod4XVUkKU",
     "cover": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-covers/6-f7f056dee9.jpg",
-    "duration": 1085448,
+    "duration": 1229034,
     "tracks": [
       {
         "id": "6NL6s0I7uOoBbUPKxdydA6",
@@ -176,6 +176,19 @@
         "durationMs": 268746,
         "spotifyUrl": "https://open.spotify.com/track/6ZLGthToczpvnL5Eoy6yrY",
         "addedAt": "2024-04-14T15:06:15Z"
+      },
+      {
+        "id": "6OWh2VzutuSRw9YX24dPpq",
+        "name": "Cape Dory",
+        "artists": [
+          "Tennis"
+        ],
+        "album": "Cape Dory",
+        "releaseDate": "2011-04-10",
+        "cover": "https://i.scdn.co/image/ab67616d0000b273508b4fe5806f9d3d58af7ca1",
+        "durationMs": 143586,
+        "spotifyUrl": "https://open.spotify.com/track/6OWh2VzutuSRw9YX24dPpq",
+        "addedAt": "2026-12-17T22:16:27Z"
       }
     ]
   },
