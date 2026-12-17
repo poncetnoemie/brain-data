@@ -4,7 +4,7 @@
     "title": "Rebecca Black - Hot Wet Delirious",
     "date": "2026-11-04",
     "type": "video",
-    "size": 2,
+    "size": 3,
     "category": "musique",
     "tags": [],
     "artists": [
@@ -15,15 +15,14 @@
     ],
     "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/posts-images/rebecca-black-hot-wet-delirious-adc1d5b012.jpg",
     "url": "https://youtu.be/MX6ZbnN0z6E?si=I6cOZI4I_vM2kriU",
-    "description": null,
-    "body": "<p>Mais fallait prévenir que <strong>Rebecca Black</strong> était cool en 2026 !</p>"
+    "body": "<p>Mais fallait prévenir que <strong>Rebecca Black</strong> était cool en 2026. Go girl!</p>\n<p>(Attention, le clip est absolument NSFW et la 5ème seconde va vous étonnez :D)</p>"
   },
   {
     "id": "music-timeliner",
     "title": "Music Timeliner",
     "date": "2026-11-01",
     "type": "post",
-    "size": 2,
+    "size": 3,
     "category": "musique",
     "tags": [
       "jeu"
@@ -31,7 +30,6 @@
     "artists": [],
     "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/posts-images/music-timeliner-c401825317.jpg",
     "url": null,
-    "description": null,
     "body": "<p>Vous aimez la musique et les choses rangées dans le bon ordre ?</p>\n<p>Une salve de 8 morceaux à classer par ordre chronologique est dispo chaque jour sur <a href=\"https://www.musictimeliner.com\" target=\"_blank\" >musictimeliner.com</a></p>"
   },
   {
@@ -39,7 +37,7 @@
     "title": "Malcriada - Under (Live on KEXP)",
     "date": "2026-09-21",
     "type": "video",
-    "size": 2,
+    "size": 3,
     "category": "musique",
     "tags": [
       "electro",
@@ -54,7 +52,6 @@
     ],
     "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/posts-images/kexp-malcriada-under-83da0c2380.jpg",
     "url": "https://youtu.be/Dxm06FUGLhA?si=v9gQ3KkO8BkQonjk",
-    "description": null,
     "body": "<p>Du Crystal Castle en remplaçant le cringe par de l&#39;auto-dérision ? C&#39;est oui en espagnol.</p>"
   },
   {
@@ -68,7 +65,6 @@
     "artists": [],
     "image": null,
     "url": null,
-    "description": null,
     "body": "<p>C&#39;est le retour du blog comme au bon vieux temps.</p>"
   }
 ]
