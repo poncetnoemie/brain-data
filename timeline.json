@@ -790,7 +790,7 @@
       },
       {
         "date": "2021-01-30",
-        "body": "<p>Mort de SOPHIE</p>",
+        "body": "<p>Mort de <strong>SOPHIE</strong></p>",
         "url": null,
         "image": null
       }
