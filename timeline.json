@@ -12,36 +12,9 @@
         "cover": "https://mosaic.scdn.co/640/ab67616d00001e025700869a50543306d71e9f29ab67616d00001e025d5a435bdd13e6f510e1e5bbab67616d00001e02acd7bfd3528656f76bf511b8ab67616d00001e02f3cb003a8fde8361bbbb43c2",
         "duration": 23221396
       },
-      "chill": {
-        "id": "118",
-        "spotifyId": "75P2L7qUpVKQBYApX6i7Hp",
-        "name": "2026 - Chill",
-        "description": "",
-        "spotifyUrl": "https://open.spotify.com/playlist/75P2L7qUpVKQBYApX6i7Hp",
-        "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:75P2L7qUpVKQBYApX6i7Hp",
-        "cover": "https://mosaic.scdn.co/640/ab67616d00001e025a01978e202d0ad7d3e5ca6eab67616d00001e026bc9283bebfd408ca3e171eeab67616d00001e027c34bf09fe2f2369180efd46ab67616d00001e02eb669b77bb18a94ab93134c9",
-        "duration": 1067376
-      },
-      "dark": {
-        "id": "119",
-        "spotifyId": "1eAp8jHaUALVdPeMZdhWsf",
-        "name": "2026 - Dark",
-        "description": "",
-        "spotifyUrl": "https://open.spotify.com/playlist/1eAp8jHaUALVdPeMZdhWsf",
-        "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:1eAp8jHaUALVdPeMZdhWsf",
-        "cover": "https://mosaic.scdn.co/640/ab67616d00001e02439a73a175c41e787912199bab67616d00001e024dc8635183ee4689d3b431d4ab67616d00001e02b7c2f8e093bbcc9bf2750698ab67616d00001e02e2675b44a672f35c44e045f8",
-        "duration": 1093166
-      },
-      "punchy": {
-        "id": "120",
-        "spotifyId": "3VNULwyZswoewiZcT1Aa3o",
-        "name": "2026 - Punchy",
-        "description": "",
-        "spotifyUrl": "https://open.spotify.com/playlist/3VNULwyZswoewiZcT1Aa3o",
-        "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:3VNULwyZswoewiZcT1Aa3o",
-        "cover": "https://i.scdn.co/image/ab67616d00001e02a185a3d176f4765bf73c8697",
-        "duration": 556677
-      }
+      "chill": null,
+      "dark": null,
+      "punchy": null
     },
     "bestTracks": [
       {
@@ -111,9 +84,9 @@
       }
     ],
     "listening": {
-      "total": 8677,
-      "uniqueArtists": 966,
-      "uniqueAlbums": 1784,
+      "total": 8752,
+      "uniqueArtists": 980,
+      "uniqueAlbums": 1804,
       "monthlyCounts": [
         1366,
         980,
@@ -126,7 +99,7 @@
         296,
         319,
         714,
-        902
+        977
       ]
     }
   },
@@ -272,7 +245,7 @@
         "spotifyUrl": "https://open.spotify.com/playlist/4rJijmlsVAPiKVCAr6z1aE",
         "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:4rJijmlsVAPiKVCAr6z1aE",
         "cover": "https://mosaic.scdn.co/640/ab67616d00001e021d0ac9055a6290edd76bea5dab67616d00001e023fd9e1afd9d4bb1ba6821d87ab67616d00001e025dc6a55d7236b8058a746574ab67616d00001e02fbc5832a2746424471a6dfa3",
-        "duration": 25706910
+        "duration": 25953250
       },
       "chill": {
         "id": "73",
