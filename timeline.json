@@ -84,9 +84,9 @@
       }
     ],
     "listening": {
-      "total": 8752,
-      "uniqueArtists": 980,
-      "uniqueAlbums": 1804,
+      "total": 8782,
+      "uniqueArtists": 981,
+      "uniqueAlbums": 1806,
       "monthlyCounts": [
         1366,
         980,
@@ -99,9 +99,10 @@
         296,
         319,
         714,
-        977
+        1007
       ]
-    }
+    },
+    "highlights": []
   },
   {
     "year": 2025,
@@ -232,7 +233,8 @@
         208,
         977
       ]
-    }
+    },
+    "highlights": []
   },
   {
     "year": 2024,
@@ -363,7 +365,8 @@
         1291,
         1120
       ]
-    }
+    },
+    "highlights": []
   },
   {
     "year": 2023,
@@ -494,7 +497,8 @@
         1614,
         1120
       ]
-    }
+    },
+    "highlights": []
   },
   {
     "year": 2022,
@@ -625,7 +629,15 @@
         999,
         1361
       ]
-    }
+    },
+    "highlights": [
+      {
+        "date": "2022-01-01",
+        "body": "<p>Split du groupe <strong>Girlpool</strong></p>",
+        "url": null,
+        "image": null
+      }
+    ]
   },
   {
     "year": 2021,
@@ -756,7 +768,8 @@
         2385,
         2494
       ]
-    }
+    },
+    "highlights": []
   },
   {
     "year": 2020,
@@ -888,6 +901,7 @@
         1832,
         2379
       ]
-    }
+    },
+    "highlights": []
   }
 ]
