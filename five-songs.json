@@ -200,7 +200,7 @@
     "spotifyUrl": "https://open.spotify.com/playlist/2wdMUWYNAO5HPod4XVUkKU",
     "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:2wdMUWYNAO5HPod4XVUkKU",
     "cover": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/five-songs-covers/6-f7f056dee9.jpg",
-    "duration": 1052874,
+    "duration": 1282914,
     "tracks": [
       {
         "id": "6OWh2VzutuSRw9YX24dPpq",
@@ -266,6 +266,19 @@
         "durationMs": 268746,
         "spotifyUrl": "https://open.spotify.com/track/6ZLGthToczpvnL5Eoy6yrY",
         "addedAt": "2024-04-14T15:06:15Z"
+      },
+      {
+        "id": "5bVOX6eyHsML2sB4aMlZEi",
+        "name": "Malibu",
+        "artists": [
+          "Hole"
+        ],
+        "album": "Celebrity Skin",
+        "releaseDate": "1998-01-01",
+        "cover": "https://i.scdn.co/image/ab67616d0000b2730649124c37ce988317263671",
+        "durationMs": 230040,
+        "spotifyUrl": "https://open.spotify.com/track/5bVOX6eyHsML2sB4aMlZEi",
+        "addedAt": "2026-12-18T00:17:33Z"
       }
     ]
   },
