@@ -1,5 +1,25 @@
 [
   {
+    "id": "fat-dog-get-ur-freak-on-missy-elliott-cover",
+    "title": "Fat Dog - Get Ur Freak On (Missy Elliott cover)",
+    "date": "2026-12-18",
+    "type": "video",
+    "size": 3,
+    "category": "musique",
+    "tags": [
+      "like a version"
+    ],
+    "artists": [
+      {
+        "id": "4DLjEphXbW7qIhX4iwmNEe",
+        "name": "Fat Dog"
+      }
+    ],
+    "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/posts-images/fat-dog-get-ur-freak-on-missy-elliott-cover-27f6fa8e45.jpg",
+    "url": "https://youtu.be/8zxu2SqTmVU?si=8zMu26XigTOl2hsd",
+    "body": ""
+  },
+  {
     "id": "rebecca-black-hot-wet-delirious",
     "title": "Rebecca Black - Hot Wet Delirious",
     "date": "2026-11-04",
