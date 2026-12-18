@@ -84,9 +84,9 @@
       }
     ],
     "listening": {
-      "total": 8789,
-      "uniqueArtists": 983,
-      "uniqueAlbums": 1809,
+      "total": 8795,
+      "uniqueArtists": 984,
+      "uniqueAlbums": 1810,
       "monthlyCounts": [
         1366,
         980,
@@ -99,7 +99,7 @@
         296,
         319,
         714,
-        1014
+        1020
       ]
     },
     "highlights": []
@@ -781,7 +781,20 @@
         2494
       ]
     },
-    "highlights": []
+    "highlights": [
+      {
+        "date": "2021-01-01",
+        "body": "<p>Les concerts annulés pour “satanisme” de <strong>Anna von Hausswolff</strong></p>",
+        "url": null,
+        "image": null
+      },
+      {
+        "date": "2021-01-30",
+        "body": "<p>Mort de SOPHIE</p>",
+        "url": null,
+        "image": null
+      }
+    ]
   },
   {
     "year": 2020,
