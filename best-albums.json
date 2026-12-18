@@ -1391,7 +1391,12 @@
       "trackNumber": 5
     },
     "addedAt": "2026-06-09T09:01:40.054Z",
-    "tags": []
+    "tags": [],
+    "links": {
+      "bandcamp": "https://mannequinpussy.bandcamp.com/album/i-got-heaven-2",
+      "deezer": "https://www.deezer.com/fr/album/489984705",
+      "appleMusic": "https://music.apple.com/fr/album/i-got-heaven/1708265210"
+    }
   },
   {
     "albumId": "6HgcWTOYtsZaLlNOoyjqGL",
