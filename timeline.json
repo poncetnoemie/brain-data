@@ -84,9 +84,9 @@
       }
     ],
     "listening": {
-      "total": 8782,
-      "uniqueArtists": 981,
-      "uniqueAlbums": 1806,
+      "total": 8789,
+      "uniqueArtists": 983,
+      "uniqueAlbums": 1809,
       "monthlyCounts": [
         1366,
         980,
@@ -99,7 +99,7 @@
         296,
         319,
         714,
-        1007
+        1014
       ]
     },
     "highlights": []
@@ -632,8 +632,14 @@
     },
     "highlights": [
       {
-        "date": "2022-01-01",
+        "date": "2022-08-25",
         "body": "<p>Split du groupe <strong>Girlpool</strong></p>",
+        "url": null,
+        "image": null
+      },
+      {
+        "date": "2022-09-01",
+        "body": "<p>Split du groupe <strong>White Lung</strong></p>",
         "url": null,
         "image": null
       }
