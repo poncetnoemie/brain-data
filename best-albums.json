@@ -1682,7 +1682,11 @@
     "releaseDate": "2022-09-10",
     "cover": "https://i.scdn.co/image/ab67616d00001e02a5f411fceda09ea64917eb55",
     "comment": null,
-    "bestTrack": null,
+    "bestTrack": {
+      "id": "3NUynwM24bmTpmFyo7ldyB",
+      "name": "Gentle Little Bird",
+      "trackNumber": 5
+    },
     "tags": [],
     "addedAt": "2026-12-17T21:55:03.440Z"
   },
