@@ -1032,6 +1032,12 @@
       ]
     },
     "highlights": [],
-    "revelation": null
+    "revelation": {
+      "artist": {
+        "id": "4vAQ4M7vgItwBtmBTgRu48",
+        "name": "Porridge Radio"
+      },
+      "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/timeline-revelations/2020-293bf719ae.webp"
+    }
   }
 ]
