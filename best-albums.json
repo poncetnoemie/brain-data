@@ -1688,7 +1688,12 @@
       "trackNumber": 5
     },
     "tags": [],
-    "addedAt": "2026-12-17T21:55:03.440Z"
+    "addedAt": "2026-12-17T21:55:03.440Z",
+    "links": {
+      "bandcamp": "https://katiekim.bandcamp.com/album/hour-of-the-ox",
+      "deezer": "https://www.deezer.com/fr/album/366575847",
+      "appleMusic": "https://music.apple.com/fr/album/hour-of-the-ox/1649800975"
+    }
   },
   {
     "albumId": "6IGs71ipeoHvu1yFvVs4yW",
