@@ -423,7 +423,13 @@
       ]
     },
     "highlights": [],
-    "revelation": null
+    "revelation": {
+      "artist": {
+        "id": "5SHgclK1ZpTdfdAmXW7J6s",
+        "name": "The Last Dinner Party"
+      },
+      "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/timeline-revelations/2024-47cf2c2a69.jpg"
+    }
   },
   {
     "year": 2023,
@@ -571,7 +577,13 @@
         "icon": null
       }
     ],
-    "revelation": null
+    "revelation": {
+      "artist": {
+        "id": "5J65ukR6WWDkuRrqYa4Knl",
+        "name": "ELOI"
+      },
+      "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/timeline-revelations/2023-3e990e47b0.jpg"
+    }
   },
   {
     "year": 2022,
