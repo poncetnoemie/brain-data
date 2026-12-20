@@ -145,7 +145,13 @@
         "icon": null
       }
     ],
-    "revelation": null
+    "revelation": {
+      "artist": {
+        "id": "4QM5QCHicznALtX885CnZC",
+        "name": "Slayyyter"
+      },
+      "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/timeline-revelations/2026-642ccb294b.webp"
+    }
   },
   {
     "year": 2025,
@@ -720,7 +726,13 @@
         "icon": null
       }
     ],
-    "revelation": null
+    "revelation": {
+      "artist": {
+        "id": "2TwOrUcYnAlIiKmVQkkoSZ",
+        "name": "Wet Leg"
+      },
+      "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/timeline-revelations/2022-e40cc18327.jpg"
+    }
   },
   {
     "year": 2021,
@@ -868,7 +880,13 @@
         "icon": null
       }
     ],
-    "revelation": null
+    "revelation": {
+      "artist": {
+        "id": "3ir2pF2mkiEWqyPenKTh5e",
+        "name": "Indigo De Souza"
+      },
+      "image": "https://raw.githubusercontent.com/poncetnoemie/brain-data/main/timeline-revelations/2021-a9b8fe8d26.jpg"
+    }
   },
   {
     "year": 2020,
