@@ -135,14 +135,14 @@
         "body": "<p>Mort de <strong>Dolly Parton</strong></p>",
         "url": null,
         "image": null,
-        "icon": null
+        "icon": "grave-stone"
       },
       {
         "date": "2026-12-18",
         "body": "<p>Mort de <strong>William Sheller</strong></p>",
         "url": null,
         "image": null,
-        "icon": null
+        "icon": "grave-stone"
       }
     ],
     "revelation": {
@@ -567,14 +567,14 @@
         "body": "<p>Split de <strong>DILLY DALLY</strong></p>",
         "url": null,
         "image": null,
-        "icon": null
+        "icon": "heart-broken"
       },
       {
         "date": "2023-07-26",
         "body": "<p>Mort de <strong>Sinéad O&#39;Connor</strong></p>",
         "url": null,
         "image": null,
-        "icon": null
+        "icon": "grave-stone"
       }
     ],
     "revelation": {
@@ -721,21 +721,21 @@
         "body": "<p>Mort de <strong>Mark Lanegan</strong></p>",
         "url": null,
         "image": null,
-        "icon": null
+        "icon": "grave-stone"
       },
       {
         "date": "2022-08-25",
         "body": "<p>Split du groupe <strong>Girlpool</strong></p>",
         "url": null,
         "image": null,
-        "icon": null
+        "icon": "heart-broken"
       },
       {
         "date": "2022-09-01",
         "body": "<p>Split du groupe <strong>White Lung</strong></p>",
         "url": null,
         "image": null,
-        "icon": null
+        "icon": "heart-broken"
       }
     ],
     "revelation": {
@@ -882,14 +882,14 @@
         "body": "<p>Mort de <strong>SOPHIE</strong></p>",
         "url": null,
         "image": null,
-        "icon": null
+        "icon": "grave-stone"
       },
       {
         "date": "2021-12-12",
         "body": "<p>Les concerts annulés pour “satanisme” de <strong>Anna von Hausswolff</strong></p>",
         "url": null,
         "image": null,
-        "icon": null
+        "icon": "emoticon-devil"
       }
     ],
     "revelation": {
