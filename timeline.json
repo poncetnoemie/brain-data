@@ -134,15 +134,18 @@
         "date": "2026-08-25",
         "body": "<p>Mort de <strong>Dolly Parton</strong></p>",
         "url": null,
-        "image": null
+        "image": null,
+        "icon": null
       },
       {
         "date": "2026-12-18",
         "body": "<p>Mort de <strong>William Sheller</strong></p>",
         "url": null,
-        "image": null
+        "image": null,
+        "icon": null
       }
-    ]
+    ],
+    "revelation": null
   },
   {
     "year": 2025,
@@ -274,7 +277,8 @@
         977
       ]
     },
-    "highlights": []
+    "highlights": [],
+    "revelation": null
   },
   {
     "year": 2024,
@@ -406,7 +410,8 @@
         1120
       ]
     },
-    "highlights": []
+    "highlights": [],
+    "revelation": null
   },
   {
     "year": 2023,
@@ -543,15 +548,18 @@
         "date": "2023-03-02",
         "body": "<p>Split de <strong>DILLY DALLY</strong></p>",
         "url": null,
-        "image": null
+        "image": null,
+        "icon": null
       },
       {
         "date": "2023-07-26",
         "body": "<p>Mort de <strong>Sinéad O&#39;Connor</strong></p>",
         "url": null,
-        "image": null
+        "image": null,
+        "icon": null
       }
-    ]
+    ],
+    "revelation": null
   },
   {
     "year": 2022,
@@ -688,21 +696,25 @@
         "date": "2022-02-22",
         "body": "<p>Mort de <strong>Mark Lanegan</strong></p>",
         "url": null,
-        "image": null
+        "image": null,
+        "icon": null
       },
       {
         "date": "2022-08-25",
         "body": "<p>Split du groupe <strong>Girlpool</strong></p>",
         "url": null,
-        "image": null
+        "image": null,
+        "icon": null
       },
       {
         "date": "2022-09-01",
         "body": "<p>Split du groupe <strong>White Lung</strong></p>",
         "url": null,
-        "image": null
+        "image": null,
+        "icon": null
       }
-    ]
+    ],
+    "revelation": null
   },
   {
     "year": 2021,
@@ -839,15 +851,18 @@
         "date": "2021-01-30",
         "body": "<p>Mort de <strong>SOPHIE</strong></p>",
         "url": null,
-        "image": null
+        "image": null,
+        "icon": null
       },
       {
         "date": "2021-12-12",
         "body": "<p>Les concerts annulés pour “satanisme” de <strong>Anna von Hausswolff</strong></p>",
         "url": null,
-        "image": null
+        "image": null,
+        "icon": null
       }
-    ]
+    ],
+    "revelation": null
   },
   {
     "year": 2020,
@@ -980,6 +995,7 @@
         2379
       ]
     },
-    "highlights": []
+    "highlights": [],
+    "revelation": null
   }
 ]
