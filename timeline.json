@@ -10,7 +10,7 @@
         "spotifyUrl": "https://open.spotify.com/playlist/7qm35QaKdP2fjsbcoMNxxI",
         "spotifyCode": "https://scannables.scdn.co/uri/plain/png/FFFFFF/black/1200/spotify:playlist:7qm35QaKdP2fjsbcoMNxxI",
         "cover": "https://mosaic.scdn.co/640/ab67616d00001e025700869a50543306d71e9f29ab67616d00001e025d5a435bdd13e6f510e1e5bbab67616d00001e02acd7bfd3528656f76bf511b8ab67616d00001e02f3cb003a8fde8361bbbb43c2",
-        "duration": 23954402
+        "duration": 24234680
       },
       "chill": {
         "id": "118",
@@ -111,9 +111,9 @@
       }
     ],
     "listening": {
-      "total": 8939,
-      "uniqueArtists": 989,
-      "uniqueAlbums": 1821,
+      "total": 8965,
+      "uniqueArtists": 990,
+      "uniqueAlbums": 1825,
       "monthlyCounts": [
         1366,
         980,
@@ -126,7 +126,7 @@
         296,
         319,
         714,
-        1164
+        1190
       ]
     },
     "highlights": [
